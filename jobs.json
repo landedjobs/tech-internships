@@ -1,5 +1,57 @@
 [
   {
+    "dedupeKey": "job:5f176c84-88c9-4807-bd9f-7a70065ba562",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Research Intern - High-Voltage Conditioning & Testing",
+    "applyUrl": "https://www.landed.jobs/jobs/5f176c84-88c9-4807-bd9f-7a70065ba562?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A5f176c84-88c9-4807-bd9f-7a70065ba562",
+    "location": "Milpitas, CA",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ce41bb0d-8a88-461b-ab2f-d9fc34d931c7",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Intern - Advanced TEM Analysis for Semiconductor Characterization",
+    "applyUrl": "https://www.landed.jobs/jobs/ce41bb0d-8a88-461b-ab2f-d9fc34d931c7?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ace41bb0d-8a88-461b-ab2f-d9fc34d931c7",
+    "location": "Boise, ID",
+    "locations": [
+      "Boise, ID"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:1f3f3da9-f796-4b4e-ad43-0a3b991728db",
     "companyId": "company_8da9315b3dc92894301348634cca4f0d",
     "company": "Rubrik",
@@ -224,6 +276,31 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ee4353a9-bbc1-4fca-9d83-ab0f121bc01d",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Intern - SSD Firmware",
+    "applyUrl": "https://www.landed.jobs/jobs/ee4353a9-bbc1-4fca-9d83-ab0f121bc01d?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Aee4353a9-bbc1-4fca-9d83-ab0f121bc01d",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
     ]
   },
   {
@@ -1435,36 +1512,6 @@
     ]
   },
   {
-    "dedupeKey": "job:bcafbcc4-aa82-4762-9bae-a5dc036af658",
-    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
-    "company": "Micron",
-    "companyDomain": "micron.com",
-    "role": "Intern - Data Science, SMAI",
-    "applyUrl": "https://www.landed.jobs/jobs/bcafbcc4-aa82-4762-9bae-a5dc036af658?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Abcafbcc4-aa82-4762-9bae-a5dc036af658",
-    "location": "Boise, ID",
-    "locations": [
-      "Boise, ID"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "LLMs",
-      "Snowflake",
-      "AWS",
-      "Google Cloud",
-      "Azure"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$930B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:e478b7c5-fdcb-4a93-9433-a4c9c8120751",
     "companyId": "company_6268792d1010ee198befb473acab3907",
     "company": "Salesforce",
@@ -1514,32 +1561,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:29419140-7115-463f-ad1b-e77669bcc81a",
-    "companyId": "company_5f3ed25a8fbe17e0ec38fb3fc85bf8e5",
-    "company": "Waymo",
-    "companyDomain": "waymo.com",
-    "role": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-    "applyUrl": "https://www.landed.jobs/jobs/29419140-7115-463f-ad1b-e77669bcc81a?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A29419140-7115-463f-ad1b-e77669bcc81a",
-    "location": "Mountain View, CA",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [
-      "C++",
-      "Python"
-    ],
-    "posted": "2026-12-09T19:38:30.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$126B valuation",
-      "Series D"
     ]
   },
   {
@@ -1758,41 +1779,6 @@
     "companyBadges": [
       "TrueUp Security 50",
       "$12.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:405dc55a-f740-47bc-b90f-c133a2f157b4",
-    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
-    "company": "Micron",
-    "companyDomain": "micron.com",
-    "role": "Intern – CMBU Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/405dc55a-f740-47bc-b90f-c133a2f157b4?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A405dc55a-f740-47bc-b90f-c133a2f157b4",
-    "location": "San Jose, CA",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "intern",
-    "skills": [
-      "Microsoft Copilot",
-      "Excel",
-      "Power BI",
-      "Python",
-      "Confluence",
-      "JIRA",
-      "JAMA",
-      "market research",
-      "competitive analysis",
-      "data analysis",
-      "business-case development"
-    ],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$930B valuation"
     ]
   },
   {
@@ -2053,33 +2039,6 @@
     ]
   },
   {
-    "dedupeKey": "job:8bbb4c49-c8b6-4611-8c56-80386442777b",
-    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
-    "company": "KLA",
-    "companyDomain": "kla.com",
-    "role": "Internship: Scanning Electron Microscopy Digital Twin",
-    "applyUrl": "https://www.landed.jobs/jobs/8bbb4c49-c8b6-4611-8c56-80386442777b?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A8bbb4c49-c8b6-4611-8c56-80386442777b",
-    "location": "Ann Arbor, MI",
-    "locations": [
-      "Ann Arbor, MI"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "TensorFlow"
-    ],
-    "posted": "2026-12-03T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$239B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:af9777be-fe24-4fc9-a968-fd2dcdee1b60",
     "companyId": "company_5fa0749b369ed1e53c7dfdc15f31a900",
     "company": "Podium",
@@ -2139,37 +2098,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$13.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:01a08608-f124-4eb2-b2be-dad3c6f2167f",
-    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
-    "company": "Micron",
-    "companyDomain": "micron.com",
-    "role": "Intern - AI Engineer Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/01a08608-f124-4eb2-b2be-dad3c6f2167f?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A01a08608-f124-4eb2-b2be-dad3c6f2167f",
-    "location": "Boise, ID",
-    "locations": [
-      "Boise, ID"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "intern",
-    "skills": [
-      "Kubernetes",
-      "Infrastructure as Code",
-      "agentic workflows",
-      "Python",
-      "Java",
-      "Go",
-      "Docker"
-    ],
-    "posted": "2026-12-02T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$930B valuation"
     ]
   },
   {
@@ -2369,6 +2297,36 @@
     ]
   },
   {
+    "dedupeKey": "job:9c07d477-1206-4ee3-a50d-df0ae7813573",
+    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
+    "company": "AbbVie",
+    "companyDomain": "abbvie.com",
+    "role": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
+    "applyUrl": "https://www.landed.jobs/jobs/9c07d477-1206-4ee3-a50d-df0ae7813573?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A9c07d477-1206-4ee3-a50d-df0ae7813573",
+    "location": "North Chicago, IL",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "SQL",
+      "Vue",
+      "large language models"
+    ],
+    "posted": "2026-12-20T21:33:57.268Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:c64fa8a8-55b9-4a31-aafb-35905ada3d80",
     "companyId": "company_9ffde7c93203599e90ab7b34364c2e95",
     "company": "OpusClip",
@@ -2474,6 +2432,66 @@
     ]
   },
   {
+    "dedupeKey": "job:4687aca5-e826-42a5-9bda-2d75910c1ea0",
+    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
+    "company": "HP",
+    "companyDomain": "hp.com",
+    "role": "Software and Engineering Intern Roles - Imaging and Print",
+    "applyUrl": "https://www.landed.jobs/jobs/4687aca5-e826-42a5-9bda-2d75910c1ea0?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A4687aca5-e826-42a5-9bda-2d75910c1ea0",
+    "location": "Corvallis, OR",
+    "locations": [
+      "Corvallis, OR"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [
+      "System Design",
+      "Requirements Analysis",
+      "Integration",
+      "Testing",
+      "Troubleshooting",
+      "Technical Documentation"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$24.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:691cb834-0097-447b-9c66-5d6005d90cfa",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "University, 2027 Spring Technologist Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/691cb834-0097-447b-9c66-5d6005d90cfa?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A691cb834-0097-447b-9c66-5d6005d90cfa",
+    "location": "Honolulu, HI",
+    "locations": [
+      "Honolulu, HI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "AWS",
+      "LLMs",
+      "RAG",
+      "computer vision"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:8f0b2fb1-f64d-4641-bd2b-fd5814a9724a",
     "companyId": "company_b8a47c7e48c41f0470223b18889960d0",
     "company": "Bms",
@@ -2518,24 +2536,61 @@
     ]
   },
   {
-    "dedupeKey": "job:2639877f-a382-4f0d-9821-ed6fb487d3d0",
-    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
-    "company": "AECOM",
-    "companyDomain": "aecom.com",
-    "role": "Engineering Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/2639877f-a382-4f0d-9821-ed6fb487d3d0?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A2639877f-a382-4f0d-9821-ed6fb487d3d0",
-    "location": "New York City, NY",
+    "dedupeKey": "job:cd2a67fd-ab58-4c05-96c5-d81734252a9a",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "University, 2027 Spring Technologist Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/cd2a67fd-ab58-4c05-96c5-d81734252a9a?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Acd2a67fd-ab58-4c05-96c5-d81734252a9a",
+    "location": "Honolulu, HI",
     "locations": [
-      "New York City, NY"
+      "Honolulu, HI"
     ],
     "remote": "hybrid",
     "region": "us",
-    "family": "software_engineering",
+    "family": "research_science",
     "level": "intern",
-    "skills": [],
-    "posted": "2026-12-17T20:55:17.977Z",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "AWS",
+      "LLMs",
+      "RAG",
+      "computer vision"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d662e5eb-d504-494d-8f39-88a96c69b8c4",
+    "companyId": "company_5a2e35f6daef19ee3fb40dbd2d92d5f2",
+    "company": "CCC Intelligent Solutions",
+    "companyDomain": "cccis.com",
+    "role": "R&D & Data Science Internship Spring 2027",
+    "applyUrl": "https://www.landed.jobs/jobs/d662e5eb-d504-494d-8f39-88a96c69b8c4?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ad662e5eb-d504-494d-8f39-88a96c69b8c4",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.6B valuation",
       "Public"
     ]
   },
@@ -3142,32 +3197,6 @@
     ]
   },
   {
-    "dedupeKey": "job:d7d8cc20-efd2-4e63-a3b0-53e049d07157",
-    "companyId": "company_bbecfd1732826939ae8d6354bd0bc941",
-    "company": "Sony",
-    "companyDomain": "sony.com",
-    "role": "Research Intern – Self-evolving Multimodal Foundation Models",
-    "applyUrl": "https://www.landed.jobs/jobs/d7d8cc20-efd2-4e63-a3b0-53e049d07157?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ad7d8cc20-efd2-4e63-a3b0-53e049d07157",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Virginia, South Africa"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "Pytorch"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$142B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:f4cba387-e182-47f3-b679-0c89ef0b94f0",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -3285,28 +3314,6 @@
     "level": "intern",
     "skills": [],
     "posted": "2026-12-15T19:30:08.355Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2953d2e5-19ed-4532-81e3-6d7fb1a559e5",
-    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
-    "company": "AbbVie",
-    "companyDomain": "abbvie.com",
-    "role": "2027 Peptide Process Chemistry Intern (PhD)",
-    "applyUrl": "https://www.landed.jobs/jobs/2953d2e5-19ed-4532-81e3-6d7fb1a559e5?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A2953d2e5-19ed-4532-81e3-6d7fb1a559e5",
-    "location": "North Chicago, IL",
-    "locations": [
-      "North Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-15T19:25:09.972Z",
     "companyTier": "B",
     "companyBadges": [
       "Public"
@@ -4319,36 +4326,6 @@
     ]
   },
   {
-    "dedupeKey": "job:1974adf7-6fbd-42b0-af82-6efa78616255",
-    "companyId": "company_e72d507c5191fcb681fb5a4f2b2356d7",
-    "company": "Rakuten Tech in Europe",
-    "companyDomain": "rakuten.com",
-    "role": "Intern - Software Engineer, AI User Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/1974adf7-6fbd-42b0-af82-6efa78616255?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A1974adf7-6fbd-42b0-af82-6efa78616255",
-    "location": "Bellevue, WA",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "React",
-      "Angular",
-      "Vue"
-    ],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$11.3B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:291f8717-d675-42d8-b5b8-e5dc73c1f269",
     "companyId": "company_afeaace04b48c29218ee873b4fecc677",
     "company": "Booz Allen Hamilton",
@@ -4782,6 +4759,38 @@
     ]
   },
   {
+    "dedupeKey": "job:4e26f30a-3c10-48a3-91b0-e812d9dfe3e3",
+    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
+    "company": "Snap",
+    "companyDomain": "snap.com",
+    "role": "Research Intern 2027",
+    "applyUrl": "https://www.landed.jobs/jobs/4e26f30a-3c10-48a3-91b0-e812d9dfe3e3?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A4e26f30a-3c10-48a3-91b0-e812d9dfe3e3",
+    "location": "Bellevue, WA",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "recommendation systems",
+      "Python",
+      "PyTorch",
+      "node",
+      "multi-GPU",
+      "AWS",
+      "Google Cloud",
+      "Azure"
+    ],
+    "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$7.9B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:60730aea-9ed8-4b3b-a32c-64265e9bf085",
     "companyId": "company_afeaace04b48c29218ee873b4fecc677",
     "company": "Booz Allen Hamilton",
@@ -4938,38 +4947,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4e26f30a-3c10-48a3-91b0-e812d9dfe3e3",
-    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
-    "company": "Snap",
-    "companyDomain": "snap.com",
-    "role": "Research Intern 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/4e26f30a-3c10-48a3-91b0-e812d9dfe3e3?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A4e26f30a-3c10-48a3-91b0-e812d9dfe3e3",
-    "location": "Bellevue, WA",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "recommendation systems",
-      "Python",
-      "PyTorch",
-      "node",
-      "multi-GPU",
-      "AWS",
-      "Google Cloud",
-      "Azure"
-    ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$7.9B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:e092d551-612e-4499-94d1-2192275c6106",
     "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
     "company": "HP",
@@ -5016,36 +4993,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$60.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4687aca5-e826-42a5-9bda-2d75910c1ea0",
-    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
-    "company": "HP",
-    "companyDomain": "hp.com",
-    "role": "Software and Engineering Intern Roles - Imaging and Print",
-    "applyUrl": "https://www.landed.jobs/jobs/4687aca5-e826-42a5-9bda-2d75910c1ea0?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A4687aca5-e826-42a5-9bda-2d75910c1ea0",
-    "location": "Corvallis, OR",
-    "locations": [
-      "Corvallis, OR"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [
-      "System Design",
-      "Requirements Analysis",
-      "Integration",
-      "Testing",
-      "Troubleshooting",
-      "Technical Documentation"
-    ],
-    "posted": "2026-12-03T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$24.9B valuation",
       "Public"
     ]
   },
@@ -5195,34 +5142,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$142B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:94c5dcb4-8373-4645-ab8e-98b7a09107c9",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Enterprise Cybersecurity Execution Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/94c5dcb4-8373-4645-ab8e-98b7a09107c9?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A94c5dcb4-8373-4645-ab8e-98b7a09107c9",
-    "location": "McLean, VA",
-    "locations": [
-      "McLean, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "security",
-    "level": "intern",
-    "skills": [
-      "cybersecurity resilience",
-      "execution frameworks",
-      "cyber security",
-      "compliance requirements",
-      "risk management practices"
-    ],
-    "posted": "2026-12-02T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -5446,6 +5365,257 @@
       "$45.4B valuation",
       "Public"
     ]
+  },
+  {
+    "dedupeKey": "job:eb31e490-1f07-42da-a96a-43f5248b2a22",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)",
+    "applyUrl": "https://www.landed.jobs/jobs/eb31e490-1f07-42da-a96a-43f5248b2a22?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Aeb31e490-1f07-42da-a96a-43f5248b2a22",
+    "location": "Boston, MA · Pittsburgh, PA",
+    "locations": [
+      "Boston, MA",
+      "Pittsburgh, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "model evaluation",
+      "Python",
+      "SQL",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "PyTorch",
+      "TensorFlow",
+      "C++"
+    ],
+    "posted": "2026-12-21T22:36:31.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f182bef2-07d2-4279-b82d-eb6ab019dec6",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+    "applyUrl": "https://www.landed.jobs/jobs/f182bef2-07d2-4279-b82d-eb6ab019dec6?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Af182bef2-07d2-4279-b82d-eb6ab019dec6",
+    "location": "Boston, MA · Pittsburgh, PA",
+    "locations": [
+      "Boston, MA",
+      "Pittsburgh, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "embeddings",
+      "Spark"
+    ],
+    "posted": "2026-12-21T17:40:28.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1c09517b-4efe-42f6-9ec8-e551bd355622",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
+    "applyUrl": "https://www.landed.jobs/jobs/1c09517b-4efe-42f6-9ec8-e551bd355622?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A1c09517b-4efe-42f6-9ec8-e551bd355622",
+    "location": "Boston, MA · Pittsburgh, PA",
+    "locations": [
+      "Boston, MA",
+      "Pittsburgh, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [
+      "CI/CD",
+      "Rust",
+      "C++",
+      "distributed systems",
+      "Python",
+      "Golang",
+      "containers"
+    ],
+    "posted": "2026-12-21T16:54:57.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:77c35623-8b8d-475a-8080-51728cf3b828",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
+    "applyUrl": "https://www.landed.jobs/jobs/77c35623-8b8d-475a-8080-51728cf3b828?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A77c35623-8b8d-475a-8080-51728cf3b828",
+    "location": "Pittsburgh, PA · Boston, MA",
+    "locations": [
+      "Pittsburgh, PA",
+      "Boston, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "intern",
+    "skills": [
+      "observability",
+      "computer vision",
+      "Python",
+      "Golang",
+      "C++",
+      "distributed systems",
+      "SQL",
+      "React",
+      "gRPC"
+    ],
+    "posted": "2026-12-21T14:32:37.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bc7a2722-4618-45d9-afe5-c7a7e029f09a",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Research Engineering Intern – PhD – Behaviors",
+    "applyUrl": "https://www.landed.jobs/jobs/bc7a2722-4618-45d9-afe5-c7a7e029f09a?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Abc7a2722-4618-45d9-afe5-c7a7e029f09a",
+    "location": "Boston, MA · Pittsburgh, PA",
+    "locations": [
+      "Boston, MA",
+      "Pittsburgh, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "PyTorch"
+    ],
+    "posted": "2026-12-21T14:31:20.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:16612b9b-c6d0-41b5-9358-1b26ec2e2605",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - AI Foundational Research (AIBT, DELTA)",
+    "applyUrl": "https://www.landed.jobs/jobs/16612b9b-c6d0-41b5-9358-1b26ec2e2605?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A16612b9b-c6d0-41b5-9358-1b26ec2e2605",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLM"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:32e4a7ea-84bf-4784-8685-b984aad1a1c2",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern – Single-Cell Epigenomics and Multiomics",
+    "applyUrl": "https://www.landed.jobs/jobs/32e4a7ea-84bf-4784-8685-b984aad1a1c2?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A32e4a7ea-84bf-4784-8685-b984aad1a1c2",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b1c71de1-392d-4a13-b55c-6831a304753c",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team",
+    "applyUrl": "https://www.landed.jobs/jobs/b1c71de1-392d-4a13-b55c-6831a304753c?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ab1c71de1-392d-4a13-b55c-6831a304753c",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "PyTorch"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b718163f-31e5-4225-b13a-6c5eb1cf8d67",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Structure & Simulation (AIDD)",
+    "applyUrl": "https://www.landed.jobs/jobs/b718163f-31e5-4225-b13a-6c5eb1cf8d67?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ab718163f-31e5-4225-b13a-6c5eb1cf8d67",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "computer vision"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bf6b8d26-e97c-4f61-9377-2d6aada3cf84",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology",
+    "applyUrl": "https://www.landed.jobs/jobs/bf6b8d26-e97c-4f61-9377-2d6aada3cf84?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Abf6b8d26-e97c-4f61-9377-2d6aada3cf84",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:0cf3fe0c-060f-4e32-acb0-7315e6160b64",
@@ -6026,6 +6196,26 @@
     ]
   },
   {
+    "dedupeKey": "job:03af274b-04c2-49be-9b2a-56aca53bb44d",
+    "companyId": "company_2dede003c6ea4bbe6b9aada735efe1c5",
+    "company": "Helen of Troy",
+    "companyDomain": "helenoftroy.com",
+    "role": "Digital Design Intern - OXO",
+    "applyUrl": "https://www.landed.jobs/jobs/03af274b-04c2-49be-9b2a-56aca53bb44d?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A03af274b-04c2-49be-9b2a-56aca53bb44d",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:0ce4fcd9-06e5-4589-886f-2cb82a9836b4",
     "companyId": "company_93ff4dd476a24ff0b729f6d6523d12ca",
     "company": "Northrop Grumman",
@@ -6094,6 +6284,73 @@
     ]
   },
   {
+    "dedupeKey": "job:35e33149-323a-4e05-8bb5-4d44edb95813",
+    "companyId": "company_3897c7f78884dd2e46e9c11438243537",
+    "company": "American Financial Group",
+    "companyDomain": "afgifg.com",
+    "role": "Technical Analyst Intern - Summer 2027",
+    "applyUrl": "https://www.landed.jobs/jobs/35e33149-323a-4e05-8bb5-4d44edb95813?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A35e33149-323a-4e05-8bb5-4d44edb95813",
+    "location": "Cincinnati, OH",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "intern",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:362fc23f-cbef-4ed4-a530-350edb79d9e1",
+    "companyId": "company_7e85d214416b720ff8a204dabf30e8cd",
+    "company": "Galderma",
+    "companyDomain": "galderma.com",
+    "role": "Galderma Summer 2027 Intern: Sales Capabilities Data Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/362fc23f-cbef-4ed4-a530-350edb79d9e1?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A362fc23f-cbef-4ed4-a530-350edb79d9e1",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "intern",
+    "skills": [
+      "Tableau",
+      "PowerBI"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:3bedd0bb-2584-4900-9c74-8813a1c263e8",
+    "companyId": "company_2de90b26613eb7712cd3b79b16a0e4ad",
+    "company": "Ghirardelli Chocolate Company",
+    "companyDomain": "ghirardelli.com",
+    "role": "Digital Designer Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/3bedd0bb-2584-4900-9c74-8813a1c263e8?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A3bedd0bb-2584-4900-9c74-8813a1c263e8",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "intern",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:46379424-389d-450d-837d-9acbe979f240",
     "companyId": "company_8d914d6b65377a14ce9c20f02316737a",
     "company": "Learfield Amplify",
@@ -6110,6 +6367,30 @@
     "level": "intern",
     "skills": [
       "Google Ads"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:51a2bff8-cf46-4a91-9453-6796f27b058b",
+    "companyId": "company_5247b69b1995ae8934817e6788b84e26",
+    "company": "Santander",
+    "companyDomain": "santander.com",
+    "role": "2027 Data & Analytics Summer Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/51a2bff8-cf46-4a91-9453-6796f27b058b?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A51a2bff8-cf46-4a91-9453-6796f27b058b",
+    "location": "Boston, MA · New York City, NY",
+    "locations": [
+      "Boston, MA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "intern",
+    "skills": [
+      "SQL",
+      "Power BI"
     ],
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "U",
@@ -6213,6 +6494,27 @@
     "remote": "",
     "region": "us",
     "family": "software_engineering",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:79f9675e-c2f0-411e-8091-b26c22381fa5",
+    "companyId": "company_5247b69b1995ae8934817e6788b84e26",
+    "company": "Santander",
+    "companyDomain": "santander.com",
+    "role": "2027 Digital Product Management & Transformation Summer Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/79f9675e-c2f0-411e-8091-b26c22381fa5?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A79f9675e-c2f0-411e-8091-b26c22381fa5",
+    "location": "New York City, NY · Miami, FL",
+    "locations": [
+      "New York City, NY",
+      "Miami, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
     "level": "intern",
     "skills": [],
     "posted": "2026-12-18T00:00:00.000Z",
@@ -6449,6 +6751,31 @@
     "level": "intern",
     "skills": [
       "Computer Vision"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:fe9b80e2-fe91-4aaa-a38d-9fb20bd0b9a0",
+    "companyId": "company_dcbd3bc5a1dcc149a7432b7a22258fb9",
+    "company": "Biogen",
+    "companyDomain": "biogen.com",
+    "role": "Intern, Real World Data Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/fe9b80e2-fe91-4aaa-a38d-9fb20bd0b9a0?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Afe9b80e2-fe91-4aaa-a38d-9fb20bd0b9a0",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "prompt engineering"
     ],
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "U",
@@ -6723,6 +7050,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:3c636fcb-d5d7-4fce-8f0a-e18ab7d02448",
+    "companyId": "company_76c6931d3498320f8486a409bfbff574",
+    "company": "Regal Rexnord",
+    "companyDomain": "regalrexnord.com",
+    "role": "Information Technology Co-Op",
+    "applyUrl": "https://www.landed.jobs/jobs/3c636fcb-d5d7-4fce-8f0a-e18ab7d02448?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A3c636fcb-d5d7-4fce-8f0a-e18ab7d02448",
+    "location": "Lincoln, MO",
+    "locations": [
+      "Lincoln, MO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:3f2464fd-b4d2-462e-a698-74fa1c8eb798",
     "companyId": "company_be5857e5b846a3c963853e21c431a2ee",
     "company": "Extant Aerospace",
@@ -6765,6 +7112,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:471a00b5-c008-4399-b818-123d1b4af20f",
+    "companyId": "company_efb76966dc85c98461a443d18c4aa19b",
+    "company": "Global Partners",
+    "companyDomain": "globalp.com",
+    "role": "Data Engineering Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/471a00b5-c008-4399-b818-123d1b4af20f?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A471a00b5-c008-4399-b818-123d1b4af20f",
+    "location": "Newton Office",
+    "locations": [
+      "Newton Office"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "CI/CD"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:88853de3-1a90-4648-9f33-e77e67eb32a7",
     "companyId": "company_8f0720519cfb80af6de7fb5af1212629",
     "company": "University of Miami",
@@ -6774,6 +7144,26 @@
     "location": "Miami, FL",
     "locations": [
       "Miami, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8b03ebb2-c0cb-4d08-b72a-71f702ef3b21",
+    "companyId": "company_dfd50b2c0c14cf637e6689107e676656",
+    "company": "Nationwide Children's Hospital",
+    "companyDomain": "nationwidechildrens.org",
+    "role": "Intern - RI Office of Technology Commercialization",
+    "applyUrl": "https://www.landed.jobs/jobs/8b03ebb2-c0cb-4d08-b72a-71f702ef3b21?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A8b03ebb2-c0cb-4d08-b72a-71f702ef3b21",
+    "location": "Columbus, OH",
+    "locations": [
+      "Columbus, OH"
     ],
     "remote": "",
     "region": "us",
@@ -7084,363 +7474,6 @@
     "level": "intern",
     "skills": [],
     "posted": "2026-12-16T19:03:00.884Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0ba1755f-ae99-4442-917d-8396156ff2c3",
-    "companyId": "company_cdb782aedf2969527fc6d62d7c532cae",
-    "company": "Concurrent Technologies Corporation",
-    "companyDomain": "ctc.com",
-    "role": "Engineering Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/0ba1755f-ae99-4442-917d-8396156ff2c3?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A0ba1755f-ae99-4442-917d-8396156ff2c3",
-    "location": "Johnstown, PA",
-    "locations": [
-      "Johnstown, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T18:57:32.959Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e5ff1f7d-e7e6-465e-a724-095adc5529a7",
-    "companyId": "company_cdb782aedf2969527fc6d62d7c532cae",
-    "company": "Concurrent Technologies Corporation",
-    "companyDomain": "ctc.com",
-    "role": "Engineering Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/e5ff1f7d-e7e6-465e-a724-095adc5529a7?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ae5ff1f7d-e7e6-465e-a724-095adc5529a7",
-    "location": "Johnstown, PA",
-    "locations": [
-      "Johnstown, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T18:53:01.077Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:24768cc1-9236-496a-9f81-246298ca1f10",
-    "companyId": "company_2adf7d3b43bede55d34e7a07e9cbf2d1",
-    "company": "The Wonderful Company",
-    "companyDomain": "wonderful.com",
-    "role": "Wonderful CSR Internship, Health and Wellness Data and Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/24768cc1-9236-496a-9f81-246298ca1f10?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A24768cc1-9236-496a-9f81-246298ca1f10",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T18:26:26.383Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:94ed64d3-1c4f-4786-8754-76aeddd8977e",
-    "companyId": "company_59664f992524c1a4108c269c6e58ce14",
-    "company": "ScorePlay",
-    "companyDomain": "scoreplay.io",
-    "role": "Forward Deployed Engineer - Internship (NYC)",
-    "applyUrl": "https://www.landed.jobs/jobs/94ed64d3-1c4f-4786-8754-76aeddd8977e?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A94ed64d3-1c4f-4786-8754-76aeddd8977e",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T15:43:44.137Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:08ec26d4-1c03-4434-bfbe-08085d7b7827",
-    "companyId": "company_bddc6b9e23fbcbf5decfc619d3e90b29",
-    "company": "Maritime Aquarium",
-    "companyDomain": "maritimeaquarium.org",
-    "role": "Undergraduate Research Intern (Seasonal)",
-    "applyUrl": "https://www.landed.jobs/jobs/08ec26d4-1c03-4434-bfbe-08085d7b7827?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A08ec26d4-1c03-4434-bfbe-08085d7b7827",
-    "location": "Norwalk, CT",
-    "locations": [
-      "Norwalk, CT"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T15:33:23.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:080d6333-4a42-4f4d-90ed-370694d439b6",
-    "companyId": "company_b218b89cdf8c622fc9af1c3ebd8ea47d",
-    "company": "Home Market Foods",
-    "companyDomain": "homemarketfoods.com",
-    "role": "R&D Co-Op Food Technologist",
-    "applyUrl": "https://www.landed.jobs/jobs/080d6333-4a42-4f4d-90ed-370694d439b6?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A080d6333-4a42-4f4d-90ed-370694d439b6",
-    "location": "Norwood, MA",
-    "locations": [
-      "Norwood, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-16T13:21:18.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:78baec99-5b13-4795-b78b-f1568d6af20c",
-    "companyId": "company_b5d62f2056169711d6a415ed2978b5d1",
-    "company": "Riverside Research",
-    "companyDomain": "riversideresearch.org",
-    "role": "2027 Cyber Scientist Internship",
-    "applyUrl": "https://www.landed.jobs/jobs/78baec99-5b13-4795-b78b-f1568d6af20c?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A78baec99-5b13-4795-b78b-f1568d6af20c",
-    "location": "Beavercreek, OH",
-    "locations": [
-      "Beavercreek, OH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d6df8ee8-7ced-45a8-900a-2e9a0acd15f0",
-    "companyId": "company_2542c64cba61ac6b685e97f3b6dfaa06",
-    "company": "Metropolitan Transportation Authority",
-    "companyDomain": "mta.info",
-    "role": "Database Administrator MS Access (User Support & Developer), Emerging Talent Intern (Summer)",
-    "applyUrl": "https://www.landed.jobs/jobs/d6df8ee8-7ced-45a8-900a-2e9a0acd15f0?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Ad6df8ee8-7ced-45a8-900a-2e9a0acd15f0",
-    "location": "Brooklyn, NY",
-    "locations": [
-      "Brooklyn, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T01:55:03.264Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f8f429ee-2582-40e1-8390-90489ce769ec",
-    "companyId": "company_2542c64cba61ac6b685e97f3b6dfaa06",
-    "company": "Metropolitan Transportation Authority",
-    "companyDomain": "mta.info",
-    "role": "Open Data Engineer, Emerging Talent Intern (Summer)",
-    "applyUrl": "https://www.landed.jobs/jobs/f8f429ee-2582-40e1-8390-90489ce769ec?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3Af8f429ee-2582-40e1-8390-90489ce769ec",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-16T01:55:03.264Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:077292ec-6652-4b5e-ad51-7ea70aea18ae",
-    "companyId": "company_f3abc5cbe497cb047e77880efd7eaa89",
-    "company": "Adimab",
-    "companyDomain": "adimab.com",
-    "role": "Antibody Machine Learning Graduate Student Internship",
-    "applyUrl": "https://www.landed.jobs/jobs/077292ec-6652-4b5e-ad51-7ea70aea18ae?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A077292ec-6652-4b5e-ad51-7ea70aea18ae",
-    "location": "Mountain View, CA",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "Tensorflow"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0b87d7fc-e491-40bb-b656-fd6c6299d4c3",
-    "companyId": "company_b5b5af01fa18ca7d0e5c02fa702c1112",
-    "company": "Slack",
-    "companyDomain": "com.pursuant",
-    "role": "Summer 2027 Intern - Slack Research, PhD",
-    "applyUrl": "https://www.landed.jobs/jobs/0b87d7fc-e491-40bb-b656-fd6c6299d4c3?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A0b87d7fc-e491-40bb-b656-fd6c6299d4c3",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "intern",
-    "skills": [
-      "go",
-      "usability testing"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:104d7421-a3da-464b-9216-20bc93bf076f",
-    "companyId": "company_2546fb2953c3c536bd86a2e8eb12664f",
-    "company": "Parsons Corporation",
-    "companyDomain": "parsons.com",
-    "role": "Data Science Intern (Summer 2027)",
-    "applyUrl": "https://www.landed.jobs/jobs/104d7421-a3da-464b-9216-20bc93bf076f?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A104d7421-a3da-464b-9216-20bc93bf076f",
-    "location": "Huntsville, AL",
-    "locations": [
-      "Huntsville, AL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:260b1c68-339e-4cca-80d4-8a6dde13caca",
-    "companyId": "company_8a2ece075651c207c30e37ad38b28512",
-    "company": "Xcel Energy",
-    "companyDomain": "xcelenergy.com",
-    "role": "System Protection Engineering Intern- CO",
-    "applyUrl": "https://www.landed.jobs/jobs/260b1c68-339e-4cca-80d4-8a6dde13caca?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A260b1c68-339e-4cca-80d4-8a6dde13caca",
-    "location": "Denver, CO",
-    "locations": [
-      "Denver, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "security",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:29ebd0dd-40b7-4f5f-866e-3fc0150e59b8",
-    "companyId": "company_d5899bc1311815012fedf7b090354bc9",
-    "company": "The Clorox Company",
-    "companyDomain": "thecloroxcompany.com",
-    "role": "Data Analytics Intern (Part-time days)",
-    "applyUrl": "https://www.landed.jobs/jobs/29ebd0dd-40b7-4f5f-866e-3fc0150e59b8?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A29ebd0dd-40b7-4f5f-866e-3fc0150e59b8",
-    "location": "Spring Hill, KS",
-    "locations": [
-      "Spring Hill, KS"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:38bfe716-2b1c-4184-86ca-2f0b14b1c4b4",
-    "companyId": "company_fbe5560e78ef8b65245e23de8673658e",
-    "company": "General Motors",
-    "companyDomain": "gm.com",
-    "role": "2027 Summer Intern - Research and Development - Magnetic Materials",
-    "applyUrl": "https://www.landed.jobs/jobs/38bfe716-2b1c-4184-86ca-2f0b14b1c4b4?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A38bfe716-2b1c-4184-86ca-2f0b14b1c4b4",
-    "location": "Warren, MI",
-    "locations": [
-      "Warren, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3909b9ea-3a45-44fb-9b6b-fc27d216a581",
-    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
-    "company": "Genentech",
-    "companyDomain": "gene.com",
-    "role": "Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/3909b9ea-3a45-44fb-9b6b-fc27d216a581?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A3909b9ea-3a45-44fb-9b6b-fc27d216a581",
-    "location": "South San Francisco, CA",
-    "locations": [
-      "South San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4b29d06b-5490-4aa7-b1ba-62ec60e47f53",
-    "companyId": "company_5825de85af8640c9f71e7e3f93df485a",
-    "company": "RLI Insurance Company",
-    "companyDomain": "rlicorp.com",
-    "role": "Data Scientist Intern - Peoria, IL (Summer 2027)",
-    "applyUrl": "https://www.landed.jobs/jobs/4b29d06b-5490-4aa7-b1ba-62ec60e47f53?utm_source=github&utm_medium=referral&utm_campaign=github-tech-internships&utm_content=job%3A4b29d06b-5490-4aa7-b1ba-62ec60e47f53",
-    "location": "Peoria, IL",
-    "locations": [
-      "Peoria, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   }
